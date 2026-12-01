@@ -1,5 +1,5 @@
 import React from 'react'
-import resume from './assets/cv.pdf'
+const resume = `${process.env.PUBLIC_URL}/resume.pdf`
 
 const dreamIcon = 'https://raw.githubusercontent.com/NavSudheer/DreamAlchemy/master/assets/images/icon.png'
 const glowImage = 'https://user-images.githubusercontent.com/9670009/214174853-16cd29d8-583e-4d3c-b233-d7de6b5283c4.png'
