@@ -118,10 +118,10 @@ const App = () => {
             <h2>Products I’ve shipped.</h2>
           </header>
           <div className="project-grid">
-            <a className="project" href="https://github.com/NavSudheer/DreamAlchemy" target="_blank" rel="noreferrer">
+            <a className="project" href="https://apps.apple.com/app/dream-alchemy/id6743727774" target="_blank" rel="noreferrer">
               <div className="project-image dream-image"><img src={dreamIcon} alt="Dream Alchemy app icon" /></div>
               <div className="project-body">
-                <div className="project-top"><span>01</span><span>View project ↗</span></div>
+                <div className="project-top"><span>01</span><span>App Store ↗</span></div>
                 <h3>Dream Alchemy</h3>
                 <p>A mobile AI product for Jungian dream analysis, with voice input, structured interpretations, history, and interactive exploration.</p>
                 <small>React Native · Expo · GPT-4 · FastAPI · PostgreSQL</small>
