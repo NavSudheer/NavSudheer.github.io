@@ -127,7 +127,7 @@ const App = () => {
                 <small>React Native · Expo · GPT-4 · FastAPI · PostgreSQL</small>
               </div>
             </a>
-            <a className="project" href="https://github.com/NavSudheer/GlowAI" target="_blank" rel="noreferrer">
+            <a className="project" href="https://glowai.xyz" target="_blank" rel="noreferrer">
               <div className="project-image glow-image"><img src={glowImage} alt="Minimal skincare products representing Glow AI" /></div>
               <div className="project-body">
                 <div className="project-top"><span>02</span><span>View project ↗</span></div>
